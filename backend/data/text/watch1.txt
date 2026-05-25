@@ -1,0 +1,1 @@
+Smartwatch with heart rate monitoring and fitness tracking.
